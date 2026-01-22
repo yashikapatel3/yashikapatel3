@@ -20,19 +20,11 @@
 ## 🛠️ Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java, spring, html, css, js, c, cpp, postgres, mysql, git, github" />
+  <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,c,cpp,postgres,mysql,git,github"/>
 </p>
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" height="170"/>
-</p>
-
----
 
 ## 🌐 Connect With Me
 
