@@ -20,7 +20,7 @@
 ## 🛠️ Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,html,css,js,c,cpp,postgres,mysql"/>
+  <img src="https://skillicons.dev/icons?i=java,springBoot,html,css,js,c,cpp,postgres,mysql"/>
 </p>
 
 ---
