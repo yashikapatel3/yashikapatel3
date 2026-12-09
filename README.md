@@ -9,7 +9,7 @@
 
 ## 👩‍💻 About Me
 
-- 🎓 B.Tech 3rd Year Student  
+- 🎓 B.Tech 4th Year Student  
 - ☕ Currently learning **Java & Spring Boot**
 - 🌐 Frontend: **HTML, CSS, JavaScript**
 - 💬 Ask me about **Core Java, OOP, REST APIs**
